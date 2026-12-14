@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "wtap",
+  "version": "1.0.0",
+  "name": "Pro W-Tap / S-Tap",
+  "environment": "client",
+  "mixins": ["wtap.mixins.json"],
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "1.21.11", "java": ">=21" }
+}
